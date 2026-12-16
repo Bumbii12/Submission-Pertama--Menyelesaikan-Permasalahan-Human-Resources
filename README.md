@@ -66,7 +66,7 @@ Dasbor bisnis berjudul **Jaya Jaya Maju - HR Attrition Dashboard** dibangun meng
 
 Penjelasan singkat mengenai *business dashboard*, kesimpulan analisis data, serta rekomendasi *action items* untuk perusahaan Jaya Jaya Maju dapat diakses melalui tautan berikut:
 
-* **Link Video:** [Tonton Video Presentasi Proyek Jaya Jaya Maju](https://link-video-kamu)
+* **Link Video:** [Tonton Video Presentasi Proyek Jaya Jaya Maju](https://youtu.be/vip8Jm_SQnI)
 
 ## Conclusion
 
