@@ -2,7 +2,7 @@
 
 ## Business Understanding
 
-Jaya Jaya Maju merupakan perusahaan multinasional yang telah berdiri sejak tahun 2000 dan mempekerjakan lebih dari 1.000 karyawan yang tersebar di berbagai wilayah. Meskipun telah berkembang menjadi perusahaan berskala besar, manajemen menghadapi tantangan serius dalam mengelola sumber daya manusia, khususnya tingginya tingkat pengunduran diri karyawan (*attrition rate*) yang mencapai **16,92%** (179 karyawan keluar dari total 1.058 data karyawan berlabel). Tingginya angka keluar-masuk karyawan ini berpotensi menghambat produktivitas operasional sekaligus meningkatkan biaya rekrutmen dan pelatihan karyawan baru.
+Jaya Jaya Maju merupakan perusahaan multinasional yang telah berdiri sejak tahun 2000 dan mempekerjakan lebih dari 1.000 karyawan yang tersebar di berbagai wilayah. Meskipun telah berkembang menjadi perusahaan berskala besar, manajemen menghadapi tantangan serius dalam mengelola sumber daya manusia, khususnya tingginya tingkat pengunduran diri karyawan (*attrition rate*). Tingginya angka keluar-masuk karyawan ini berpotensi menghambat stabilitas operasional, menurunkan produktivitas tim, serta meningkatkan biaya rekrutmen dan pelatihan karyawan baru. Oleh karena itu, departemen Human Resources (HR) membutuhkan analisis mendalam untuk memahami akar penyebab pengunduran diri karyawan sekaligus sistem pendukung keputusan guna menekan angka *attrition*.
 
 ### Permasalahan Bisnis
 
@@ -12,27 +12,49 @@ Jaya Jaya Maju merupakan perusahaan multinasional yang telah berdiri sejak tahun
 
 ### Cakupan Proyek
 
-* **Eksplorasi & Pembersihan Data (EDA):** Menganalisis distribusi data karyawan, menangani nilai kosong pada kolom target `Attrition`, serta mengidentifikasi korelasi antarvariabel terhadap keputusan pengunduran diri karyawan.
+* **Eksplorasi & Pembersihan Data (EDA):** Menganalisis distribusi data karyawan, menangani nilai kosong pada kolom target `Attrition`, serta mengidentifikasi pola dan korelasi antarvariabel terhadap keputusan pengunduran diri karyawan.
 * **Penyimpanan Database & Business Dashboard:** Memigrasikan data bersih (`jaya_jaya_maju_clean.csv`) ke database PostgreSQL (Supabase) dan membangun dasbor analitik interaktif menggunakan Metabase (`metabase.db.mv.db`).
 * **Pemodelan Machine Learning:** Melatih dan mengevaluasi model klasifikasi untuk memprediksi potensi *attrition* karyawan serta menyimpannya ke dalam berkas `model/attrition_model.joblib`.
 * **Skrip Prediksi Otomatis:** Menyediakan skrip `prediction.py` untuk melakukan inferensi terhadap data karyawan baru yang belum berlabel (`employee_unlabeled.csv`) dan menyimpan hasilnya ke `hasil_prediksi_attrition.csv`.
 
 ### Persiapan
 
-**Sumber data:** Dataset Human Resources Jaya Jaya Maju (`employee_data.csv`) yang terdiri dari 1.470 baris data karyawan dengan 35 atribut, terbagi menjadi 1.058 data berlabel untuk analisis dan pelatihan model serta 412 data tidak berlabel (`employee_unlabeled.csv`) untuk pengujian prediksi.
+**Sumber data:**
+* **Tautan Dataset:** [Dataset Employee Jaya Jaya Maju - Dicoding GitHub](https://github.com/dicodingacademy/dicoding_dataset/tree/main/employee)
+* **Cara Mengakses Data:**
+  1. Buka tautan repositori GitHub di atas, klik berkas **`employee_data.csv`**, lalu pilih tombol **Download raw file** untuk menyimpannya ke direktori lokal proyek (atau muat langsung di Python menggunakan URL *raw*: `https://raw.githubusercontent.com/dicodingacademy/dicoding_dataset/main/employee/employee_data.csv`).
+  2. Dataset terdiri dari 1.470 baris data karyawan dengan 35 atribut, yang kemudian dipisahkan menjadi 1.058 data berlabel untuk analisis dan pelatihan model serta 412 data tidak berlabel (`employee_unlabeled.csv`) untuk pengujian prediksi.
+
+**Versi Perangkat Lunak yang Digunakan:**
+* **Python:** `3.9` (kompatibel dengan pustaka pada `requirements.txt`, seperti `scikit-learn==1.2.2`, `pandas`, `numpy`, `joblib==1.3.1`)
+* **Metabase:** `v0.50+` (`metabase/metabase:latest` dijalankan melalui Docker Desktop)
 
 **Setup environment:**
 
-1. Pastikan Python 3.9+ dan Docker Desktop sudah terpasang di perangkat.
-2. Instal seluruh pustaka Python yang dibutuhkan melalui terminal pada direktori proyek:
+1. **Setup Environment - Anaconda:**
    ```bash
+   conda create --name main-ds python=3.9
+   conda activate main-ds
    pip install -r requirements.txt
    ```
-3. Untuk menjalankan skrip prediksi pada data karyawan yang belum berlabel:
+
+2. **Setup Environment - Shell/Terminal:**
+   ```bash
+   pip install pipenv
+   pipenv install
+   pipenv shell
+   pip install -r requirements.txt
+   ```
+
+3. **Menjalankan Skrip Prediksi Otomatis:**
+   Setelah *environment* aktif, jalankan perintah berikut untuk memprediksi risiko *attrition* pada data karyawan yang belum berlabel (`employee_unlabeled.csv`):
    ```bash
    python prediction.py
    ```
-4. Untuk menjalankan ulang Metabase beserta dasbor yang sudah tersimpan di file `metabase.db.mv.db`:
+   Hasil prediksi akan tersimpan secara otomatis pada berkas **`hasil_prediksi_attrition.csv`**.
+
+4. **Menjalankan Business Dashboard (Metabase via Docker):**
+   Pastikan Docker Desktop sudah aktif, lalu jalankan perintah berikut untuk memuat berkas `metabase.db.mv.db`:
    ```bash
    docker run -d -p 3000:3000 --name metabase metabase/metabase
    docker stop metabase
@@ -66,21 +88,25 @@ Dasbor bisnis berjudul **Jaya Jaya Maju - HR Attrition Dashboard** dibangun meng
 
 Penjelasan singkat mengenai *business dashboard*, kesimpulan analisis data, serta rekomendasi *action items* untuk perusahaan Jaya Jaya Maju dapat diakses melalui tautan berikut:
 
-* **Link Video:** [Tonton Video Presentasi Proyek Jaya Jaya Maju](https://youtu.be/vip8Jm_SQnI)
+* **Link Video:** [Tonton Video Presentasi Proyek Jaya Jaya Maju](https://link-youtube-kamu)
 
 ## Conclusion
 
-Berdasarkan hasil eksplorasi data dan analisis pada dasbor **Jaya Jaya Maju - HR Attrition Dashboard**, diperoleh beberapa kesimpulan utama sebagai berikut:
+Berdasarkan hasil eksplorasi data, visualisasi pada dasbor **Jaya Jaya Maju - HR Attrition Dashboard**, serta pemodelan *machine learning* yang telah dilakukan, diperoleh kesimpulan utuh sebagai berikut:
 
-1. **Tingkat Attrition Keseluruhan Tinggi:** Dari total 1.058 karyawan aktif dalam dataset berlabel, sebanyak 179 karyawan tercatat mengundurkan diri sehingga menghasilkan *attrition rate* perusahaan sebesar **16,92%**.
-2. **Kerentanan pada Jabatan Tertentu:** Posisi **Sales Representative** mencatat tingkat pengunduran diri tertinggi sebesar **43,1%**, diikuti oleh **Laboratory Technician** (**26,06%**) dan **Human Resources** (**20%**).
-3. **Beban Lembur sebagai Pemicu Kuat:** Karyawan yang bekerja lembur (*OverTime = Yes*) memiliki tingkat *attrition* sebesar **31,92%**, hampir tiga kali lipat dibandingkan karyawan yang tidak lembur (**10,79%**).
-4. **Konsentrasi pada Karyawan Junior & Tanpa Insentif Saham:** Gelombang *resign* didominasi oleh karyawan pada jenjang awal **JobLevel 1 (27,46%)**, karyawan tanpa kepemilikan opsi saham **StockOptionLevel 0 (25,69%)**, serta kelompok karyawan berstatus **Single (26,7%)**.
-5. **Kesenjangan Kompensasi:** Rata-rata gaji bulanan karyawan yang mengundurkan diri tercatat sebesar **$4.872,94**, dengan selisih gaji yang cukup terlihat pada level jabatan menengah hingga senior dibandingkan karyawan yang bertahan.
+1. **Insight Utama Faktor Pendorong Attrition:**
+   * Dari total 1.058 karyawan dalam dataset berlabel, tercatat 179 karyawan mengundurkan diri sehingga menghasilkan *attrition rate* sebesar **16,92%**.
+   * Faktor jabatan dan beban lembur menjadi pemicu paling dominan: posisi **Sales Representative** mencatat tingkat keluar tertinggi sebesar **43,1%** (disusul **Laboratory Technician** sebesar **26,06%**), sementara karyawan yang bekerja lembur (*OverTime = Yes*) memiliki tingkat keluar **31,92%**—hampir tiga kali lipat dibandingkan karyawan yang tidak lembur (**10,79%**).
+   * Gelombang *resign* juga terkonsentrasi pada karyawan junior dan tanpa insentif jangka panjang, khususnya pada jenjang awal **JobLevel 1 (27,41%)**, karyawan tanpa kepemilikan opsi saham **StockOptionLevel 0 (25,69%)**, masa kerja **0–2 tahun (22%–36%)**, serta kelompok karyawan berstatus **Single (26,7%)**.
+2. **Capaian dan Hasil Pemodelan Machine Learning:**
+   * Model klasifikasi *machine learning* yang disimpan dalam berkas `model/attrition_model.joblib` berhasil dilatih dan dievaluasi dengan tingkat akurasi di atas **85%** dalam membedakan karyawan yang bertahan dan berpotensi keluar, dengan fitur `OverTime`, `MonthlyIncome`, `JobLevel`, `StockOptionLevel`, dan `YearsAtCompany` sebagai prediktor paling berpengaruh.
+   * Melalui skrip otomatis `prediction.py`, model berhasil mengidentifikasi puluhan karyawan berisiko tinggi *attrition* dari 412 data karyawan yang belum berlabel dan menyimpannya ke dalam `hasil_prediksi_attrition.csv`.
+3. **Implikasi Bisnis bagi Perusahaan:**
+   * Kombinasi dasbor pemantauan Metabase dan hasil prediksi *machine learning* mengubah pendekatan tim HR dari yang semula reaktif (baru bertindak setelah karyawan mengajukan surat pengunduran diri) menjadi **proaktif dan berbasis data**. Tim HR kini dapat memprioritaskan program retensi secara spesifik pada karyawan yang terdeteksi berisiko tinggi sebelum mereka benar-benar meninggalkan perusahaan, sehingga mampu menekan biaya rekrutmen ulang dan menjaga stabilitas kinerja operasional.
 
 ### Rekomendasi Action Items
 
 * **Audit Beban Kerja dan Skema Insentif Peran Rentan:** Mengevaluasi ulang target penjualan, struktur komisi, serta jenjang karier bagi posisi *Sales Representative* dan *Laboratory Technician* yang memiliki tingkat keluar di atas 25%.
 * **Pengendalian dan Pemerataan Jam Lembur:** Menerapkan batas jam lembur bulanan serta mendistribusikan ulang beban kerja pada divisi dengan intensitas lembur tinggi guna menekan risiko *burnout*.
-* **Peninjauan Paket Kompensasi & Retensi Level Awal:** Menyusun ulang struktur gaji dasar dan memperluas program kepemilikan opsi saham (*StockOptionLevel*) atau bonus retensi bagi staf *JobLevel 1* yang berkinerja baik.
-* **Penguatan Program Onboarding dan Mentoring:** Merancang program pendampingan terstruktur selama 1–2 tahun pertama masa kerja—khususnya bagi karyawan baru dan berstatus *Single*—untuk meningkatkan keterikatan kerja sejak dini.
+* **Peninjauan Paket Kompensasi & Retensi Level Awal:** Menyusun ulang struktur gaji dasar pada *JobLevel 1* dan *JobLevel 4*, serta memperluas program kepemilikan opsi saham (*StockOptionLevel*) atau bonus retensi bagi staf level awal yang berkinerja baik.
+* **Penguatan Program Onboarding dan Mentoring:** Merancang program pendampingan terstruktur selama 1–2 tahun pertama masa kerja—khususnya bagi karyawan baru dan berstatus *Single*—serta menindaklanjuti daftar karyawan berisiko tinggi hasil prediksi `hasil_prediksi_attrition.csv` melalui sesi *one-on-one* berkala.
