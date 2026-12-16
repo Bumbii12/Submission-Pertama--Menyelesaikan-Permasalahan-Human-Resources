@@ -1,0 +1,413 @@
+EmployeeId,Department,JobRole,OverTime,MonthlyIncome,Prediksi_Attrition,Probabilitas_Keluar (%)
+1,Human Resources,Human Resources,Yes,2991,Berisiko Keluar (1),56.5
+5,Research & Development,Research Scientist,No,2001,Bertahan (0),1.21
+6,Human Resources,Human Resources,No,2804,Bertahan (0),32.73
+13,Sales,Sales Executive,Yes,4591,Bertahan (0),37.18
+19,Research & Development,Manufacturing Director,No,5206,Bertahan (0),0.34
+26,Research & Development,Laboratory Technician,No,3211,Bertahan (0),18.84
+27,Research & Development,Laboratory Technician,No,2296,Berisiko Keluar (1),66.54
+30,Human Resources,Manager,No,19658,Bertahan (0),1.48
+38,Research & Development,Laboratory Technician,No,4876,Bertahan (0),28.6
+47,Sales,Sales Executive,No,5343,Bertahan (0),5.57
+48,Human Resources,Human Resources,No,2064,Bertahan (0),2.55
+52,Sales,Manager,Yes,19331,Bertahan (0),36.79
+53,Research & Development,Manufacturing Director,No,4724,Bertahan (0),15.81
+56,Research & Development,Research Scientist,No,2141,Berisiko Keluar (1),63.37
+62,Sales,Sales Representative,No,2404,Bertahan (0),33.49
+66,Research & Development,Research Director,No,16704,Berisiko Keluar (1),66.31
+67,Sales,Sales Representative,No,3482,Bertahan (0),7.63
+70,Sales,Sales Representative,No,3540,Bertahan (0),26.39
+72,Research & Development,Laboratory Technician,No,4789,Bertahan (0),41.63
+75,Sales,Manager,Yes,17875,Bertahan (0),6.34
+76,Research & Development,Laboratory Technician,No,3978,Berisiko Keluar (1),70.66
+79,Sales,Sales Executive,Yes,6583,Bertahan (0),21.66
+80,Research & Development,Research Scientist,No,5433,Bertahan (0),3.92
+83,Research & Development,Laboratory Technician,No,2105,Berisiko Keluar (1),50.36
+87,Sales,Sales Executive,No,6652,Berisiko Keluar (1),61.54
+89,Sales,Sales Executive,No,7314,Bertahan (0),1.29
+90,Sales,Sales Executive,Yes,5087,Bertahan (0),21.82
+91,Research & Development,Laboratory Technician,No,3986,Bertahan (0),8.59
+92,Research & Development,Research Scientist,Yes,4284,Bertahan (0),30.79
+94,Research & Development,Research Scientist,Yes,2814,Berisiko Keluar (1),90.45
+96,Research & Development,Healthcare Representative,No,5373,Bertahan (0),29.38
+98,Sales,Sales Executive,Yes,10448,Berisiko Keluar (1),94.84
+103,Research & Development,Research Scientist,No,3537,Berisiko Keluar (1),67.04
+105,Sales,Sales Executive,No,13225,Bertahan (0),0.97
+108,Research & Development,Research Scientist,No,4735,Bertahan (0),0.75
+116,Research & Development,Laboratory Technician,Yes,6472,Bertahan (0),7.65
+118,Research & Development,Healthcare Representative,No,5294,Bertahan (0),7.7
+120,Research & Development,Laboratory Technician,No,3069,Bertahan (0),4.19
+124,Research & Development,Laboratory Technician,Yes,2408,Berisiko Keluar (1),79.17
+125,Research & Development,Laboratory Technician,No,2867,Bertahan (0),42.5
+130,Research & Development,Healthcare Representative,Yes,7879,Bertahan (0),8.5
+131,Sales,Sales Executive,No,8938,Bertahan (0),1.87
+132,Research & Development,Healthcare Representative,No,5399,Bertahan (0),28.69
+144,Research & Development,Healthcare Representative,Yes,4035,Bertahan (0),23.36
+145,Research & Development,Healthcare Representative,No,5968,Bertahan (0),0.96
+148,Research & Development,Research Scientist,No,3312,Bertahan (0),5.92
+151,Sales,Sales Executive,No,8620,Bertahan (0),5.14
+157,Research & Development,Healthcare Representative,No,6306,Bertahan (0),0.22
+158,Research & Development,Research Scientist,No,4774,Berisiko Keluar (1),50.59
+159,Human Resources,Human Resources,Yes,2148,Berisiko Keluar (1),53.3
+164,Research & Development,Research Scientist,Yes,2932,Bertahan (0),16.89
+173,Research & Development,Research Scientist,No,2936,Bertahan (0),17.5
+183,Research & Development,Research Scientist,No,3445,Bertahan (0),18.65
+188,Sales,Sales Executive,No,6712,Bertahan (0),4.2
+192,Sales,Sales Executive,No,7644,Bertahan (0),12.44
+193,Research & Development,Manufacturing Director,No,5042,Berisiko Keluar (1),58.84
+198,Sales,Sales Executive,No,4393,Bertahan (0),11.28
+200,Research & Development,Healthcare Representative,No,10748,Bertahan (0),4.74
+201,Sales,Sales Executive,No,5473,Bertahan (0),47.66
+202,Research & Development,Research Scientist,Yes,2436,Berisiko Keluar (1),83.64
+209,Research & Development,Healthcare Representative,Yes,11245,Berisiko Keluar (1),90.64
+212,Sales,Sales Executive,No,4684,Bertahan (0),36.78
+220,Research & Development,Laboratory Technician,No,3907,Bertahan (0),45.21
+222,Research & Development,Research Director,No,16413,Bertahan (0),2.86
+228,Research & Development,Research Scientist,No,5003,Bertahan (0),33.73
+231,Research & Development,Healthcare Representative,No,6513,Bertahan (0),0.62
+232,Research & Development,Research Scientist,No,5878,Bertahan (0),32.87
+238,Sales,Sales Executive,No,4978,Bertahan (0),32.65
+242,Research & Development,Research Scientist,Yes,5747,Berisiko Keluar (1),82.18
+243,Research & Development,Research Scientist,No,5467,Bertahan (0),3.59
+252,Sales,Sales Executive,Yes,9854,Berisiko Keluar (1),87.07
+254,Human Resources,Human Resources,No,9756,Bertahan (0),12.74
+257,Sales,Sales Executive,Yes,10368,Bertahan (0),12.09
+259,Research & Development,Research Scientist,No,3902,Bertahan (0),15.35
+261,Sales,Sales Executive,No,5869,Berisiko Keluar (1),84.71
+273,Research & Development,Laboratory Technician,No,2272,Berisiko Keluar (1),87.04
+276,Research & Development,Research Scientist,No,2809,Bertahan (0),18.41
+278,Research & Development,Research Scientist,No,2662,Bertahan (0),9.4
+284,Sales,Sales Executive,No,4648,Berisiko Keluar (1),70.75
+289,Human Resources,Human Resources,No,2956,Bertahan (0),14.26
+291,Research & Development,Healthcare Representative,No,5562,Bertahan (0),4.7
+303,Sales,Sales Executive,Yes,4907,Bertahan (0),39.98
+305,Research & Development,Laboratory Technician,No,2367,Berisiko Keluar (1),81.57
+312,Research & Development,Research Scientist,No,3591,Bertahan (0),9.29
+313,Research & Development,Research Scientist,No,2929,Bertahan (0),36.0
+314,Sales,Sales Executive,No,4189,Berisiko Keluar (1),63.74
+318,Research & Development,Manufacturing Director,No,5151,Bertahan (0),36.73
+319,Research & Development,Healthcare Representative,No,8008,Bertahan (0),10.58
+324,Sales,Sales Representative,No,2966,Berisiko Keluar (1),51.24
+326,Research & Development,Healthcare Representative,No,6870,Bertahan (0),36.83
+332,Research & Development,Manufacturing Director,No,9667,Berisiko Keluar (1),59.69
+333,Research & Development,Laboratory Technician,No,4404,Bertahan (0),31.87
+340,Research & Development,Manufacturing Director,No,5377,Bertahan (0),7.12
+341,Research & Development,Manufacturing Director,Yes,10209,Berisiko Keluar (1),88.78
+342,Human Resources,Human Resources,No,6430,Bertahan (0),25.67
+346,Human Resources,Human Resources,No,3886,Bertahan (0),41.0
+348,Research & Development,Manufacturing Director,No,5768,Bertahan (0),15.91
+354,Research & Development,Laboratory Technician,No,2544,Bertahan (0),19.9
+361,Research & Development,Research Scientist,No,3375,Bertahan (0),13.58
+371,Research & Development,Laboratory Technician,No,3968,Bertahan (0),17.34
+372,Research & Development,Research Director,No,11957,Bertahan (0),0.55
+376,Sales,Sales Executive,No,5406,Bertahan (0),5.22
+378,Research & Development,Research Scientist,Yes,5410,Berisiko Keluar (1),64.07
+380,Research & Development,Healthcare Representative,No,10883,Bertahan (0),1.23
+383,Research & Development,Laboratory Technician,No,2570,Bertahan (0),3.17
+384,Sales,Sales Executive,No,5380,Bertahan (0),21.23
+387,Research & Development,Laboratory Technician,No,3407,Bertahan (0),23.87
+390,Sales,Sales Representative,Yes,5405,Berisiko Keluar (1),59.97
+392,Sales,Sales Executive,Yes,10447,Bertahan (0),34.9
+396,Sales,Sales Executive,No,12031,Berisiko Keluar (1),83.15
+397,Research & Development,Laboratory Technician,No,2587,Bertahan (0),42.26
+398,Research & Development,Manufacturing Director,No,9679,Bertahan (0),27.29
+402,Research & Development,Research Scientist,No,3055,Bertahan (0),3.13
+408,Sales,Sales Executive,No,5507,Berisiko Keluar (1),66.25
+410,Research & Development,Laboratory Technician,Yes,4025,Berisiko Keluar (1),91.96
+413,Research & Development,Healthcare Representative,No,4617,Berisiko Keluar (1),67.26
+423,Research & Development,Manufacturing Director,Yes,10333,Berisiko Keluar (1),56.98
+428,Research & Development,Laboratory Technician,No,2974,Bertahan (0),38.84
+436,Research & Development,Research Scientist,No,2367,Berisiko Keluar (1),67.6
+437,Research & Development,Healthcare Representative,Yes,5689,Berisiko Keluar (1),50.77
+445,Sales,Sales Executive,No,6029,Berisiko Keluar (1),57.92
+449,Sales,Sales Executive,No,8161,Berisiko Keluar (1),54.8
+453,Research & Development,Manufacturing Director,No,4374,Bertahan (0),2.31
+454,Research & Development,Healthcare Representative,No,7005,Bertahan (0),7.67
+455,Sales,Sales Representative,Yes,2655,Bertahan (0),29.8
+462,Research & Development,Laboratory Technician,Yes,2587,Berisiko Keluar (1),51.18
+465,Research & Development,Manufacturing Director,No,4213,Bertahan (0),32.23
+467,Research & Development,Manufacturing Director,Yes,6516,Bertahan (0),30.74
+478,Sales,Sales Executive,No,10306,Berisiko Keluar (1),67.49
+479,Research & Development,Research Scientist,No,3785,Berisiko Keluar (1),68.58
+482,Research & Development,Healthcare Representative,No,5538,Bertahan (0),14.95
+483,Research & Development,Healthcare Representative,No,9715,Bertahan (0),19.15
+487,Research & Development,Laboratory Technician,No,3306,Bertahan (0),12.79
+493,Research & Development,Healthcare Representative,Yes,13966,Bertahan (0),3.46
+502,Research & Development,Laboratory Technician,Yes,3989,Berisiko Keluar (1),92.19
+503,Sales,Sales Executive,Yes,4001,Bertahan (0),0.84
+504,Research & Development,Research Scientist,No,1563,Bertahan (0),46.3
+506,Research & Development,Research Director,Yes,19328,Bertahan (0),4.6
+509,Human Resources,Human Resources,No,3539,Bertahan (0),2.69
+518,Research & Development,Research Scientist,No,4084,Berisiko Keluar (1),73.94
+520,Sales,Sales Executive,Yes,4581,Berisiko Keluar (1),60.29
+522,Research & Development,Manufacturing Director,No,10169,Bertahan (0),7.9
+523,Research & Development,Manufacturing Director,Yes,4440,Berisiko Keluar (1),74.85
+524,Research & Development,Laboratory Technician,No,2018,Berisiko Keluar (1),51.74
+530,Research & Development,Laboratory Technician,No,1393,Berisiko Keluar (1),56.42
+533,Research & Development,Laboratory Technician,No,2468,Berisiko Keluar (1),62.74
+535,Research & Development,Manufacturing Director,Yes,7756,Bertahan (0),11.44
+538,Research & Development,Research Scientist,No,5208,Bertahan (0),5.38
+541,Sales,Sales Executive,No,6735,Berisiko Keluar (1),87.28
+542,Research & Development,Laboratory Technician,No,2289,Bertahan (0),8.3
+545,Research & Development,Healthcare Representative,Yes,6388,Bertahan (0),25.42
+548,Sales,Sales Executive,Yes,10854,Berisiko Keluar (1),75.56
+555,Research & Development,Research Scientist,No,5470,Bertahan (0),4.34
+560,Research & Development,Research Scientist,No,2073,Bertahan (0),18.24
+562,Research & Development,Laboratory Technician,Yes,3977,Berisiko Keluar (1),59.5
+564,Sales,Sales Executive,No,9924,Bertahan (0),5.76
+569,Research & Development,Laboratory Technician,No,2339,Bertahan (0),37.62
+571,Research & Development,Healthcare Representative,No,8926,Bertahan (0),1.5
+574,Research & Development,Laboratory Technician,No,3812,Bertahan (0),15.59
+575,Sales,Sales Executive,No,10422,Bertahan (0),5.41
+591,Sales,Sales Representative,No,3067,Bertahan (0),36.4
+592,Research & Development,Healthcare Representative,No,7510,Bertahan (0),9.14
+596,Research & Development,Laboratory Technician,No,2008,Bertahan (0),19.45
+600,Research & Development,Healthcare Representative,Yes,6142,Berisiko Keluar (1),61.87
+608,Sales,Manager,No,19833,Berisiko Keluar (1),80.1
+612,Research & Development,Research Scientist,No,2972,Berisiko Keluar (1),77.46
+615,Research & Development,Manufacturing Director,No,5906,Bertahan (0),6.73
+616,Research & Development,Laboratory Technician,No,2561,Berisiko Keluar (1),96.42
+622,Research & Development,Research Scientist,No,4108,Bertahan (0),48.75
+624,Research & Development,Research Scientist,No,2438,Berisiko Keluar (1),53.09
+625,Research & Development,Laboratory Technician,No,2647,Bertahan (0),18.4
+630,Sales,Sales Executive,No,5154,Bertahan (0),0.71
+636,Human Resources,Human Resources,No,2706,Bertahan (0),3.69
+640,Sales,Sales Executive,No,6815,Bertahan (0),21.91
+641,Human Resources,Human Resources,No,1555,Berisiko Keluar (1),62.5
+642,Research & Development,Research Scientist,No,2782,Bertahan (0),3.47
+643,Research & Development,Laboratory Technician,Yes,2660,Berisiko Keluar (1),79.03
+644,Research & Development,Laboratory Technician,No,2571,Bertahan (0),22.79
+648,Research & Development,Laboratory Technician,No,3838,Berisiko Keluar (1),55.04
+650,Research & Development,Laboratory Technician,Yes,4723,Berisiko Keluar (1),70.31
+660,Research & Development,Laboratory Technician,Yes,2074,Berisiko Keluar (1),84.97
+663,Research & Development,Laboratory Technician,No,3477,Bertahan (0),14.58
+671,Research & Development,Research Scientist,No,2580,Berisiko Keluar (1),52.88
+676,Sales,Sales Executive,No,4440,Bertahan (0),1.04
+679,Sales,Manager,No,16606,Bertahan (0),5.61
+686,Research & Development,Research Director,Yes,13744,Bertahan (0),3.31
+688,Research & Development,Manufacturing Director,No,13570,Bertahan (0),12.92
+690,Sales,Sales Executive,No,9525,Bertahan (0),23.06
+693,Sales,Sales Executive,No,8346,Bertahan (0),42.64
+695,Research & Development,Research Director,Yes,19049,Bertahan (0),3.54
+698,Sales,Sales Representative,Yes,1569,Berisiko Keluar (1),95.9
+701,Research & Development,Laboratory Technician,No,3180,Bertahan (0),9.02
+706,Sales,Sales Executive,No,4850,Bertahan (0),36.93
+707,Human Resources,Human Resources,No,2187,Bertahan (0),28.64
+709,Research & Development,Laboratory Technician,No,2690,Bertahan (0),17.11
+711,Sales,Manager,No,17567,Bertahan (0),17.34
+714,Human Resources,Human Resources,No,2863,Berisiko Keluar (1),92.38
+716,Research & Development,Research Scientist,No,4285,Bertahan (0),29.37
+717,Sales,Sales Executive,No,5736,Bertahan (0),37.21
+719,Sales,Sales Executive,Yes,7083,Berisiko Keluar (1),68.66
+727,Research & Development,Manufacturing Director,No,8376,Bertahan (0),33.38
+731,Sales,Sales Executive,Yes,4599,Berisiko Keluar (1),86.1
+732,Research & Development,Manufacturing Director,No,5238,Bertahan (0),34.73
+742,Sales,Sales Executive,No,12936,Berisiko Keluar (1),98.03
+744,Research & Development,Research Scientist,Yes,4787,Berisiko Keluar (1),82.08
+746,Sales,Sales Executive,Yes,9713,Bertahan (0),23.06
+751,Research & Development,Healthcare Representative,No,8853,Bertahan (0),10.71
+759,Research & Development,Research Scientist,No,1514,Bertahan (0),49.2
+761,Research & Development,Healthcare Representative,No,5033,Bertahan (0),4.27
+765,Research & Development,Research Scientist,Yes,4930,Berisiko Keluar (1),86.21
+766,Research & Development,Healthcare Representative,No,8606,Bertahan (0),29.39
+768,Research & Development,Healthcare Representative,No,4448,Bertahan (0),10.28
+769,Research & Development,Manufacturing Director,No,5770,Bertahan (0),0.86
+770,Sales,Sales Executive,No,6439,Bertahan (0),4.52
+772,Research & Development,Laboratory Technician,No,2013,Bertahan (0),37.82
+773,Research & Development,Manager,No,18880,Bertahan (0),46.17
+775,Research & Development,Manufacturing Director,No,4877,Berisiko Keluar (1),51.69
+781,Research & Development,Manufacturing Director,No,4320,Berisiko Keluar (1),51.21
+785,Research & Development,Laboratory Technician,No,3702,Bertahan (0),17.22
+792,Sales,Sales Representative,Yes,2380,Berisiko Keluar (1),92.33
+794,Human Resources,Human Resources,Yes,5743,Berisiko Keluar (1),71.16
+797,Sales,Sales Executive,No,13341,Berisiko Keluar (1),92.55
+809,Sales,Sales Executive,No,5332,Berisiko Keluar (1),65.02
+810,Research & Development,Manager,No,15379,Bertahan (0),6.39
+817,Sales,Sales Representative,No,2033,Bertahan (0),16.85
+829,Research & Development,Manufacturing Director,Yes,7945,Berisiko Keluar (1),65.5
+831,Research & Development,Manufacturing Director,No,10435,Bertahan (0),18.91
+833,Research & Development,Healthcare Representative,No,7441,Bertahan (0),21.01
+837,Sales,Sales Executive,No,9637,Berisiko Keluar (1),54.38
+838,Research & Development,Research Director,Yes,15787,Bertahan (0),21.77
+848,Research & Development,Manager,No,17174,Bertahan (0),1.02
+853,Sales,Sales Representative,No,1790,Berisiko Keluar (1),94.23
+859,Sales,Sales Executive,No,5505,Bertahan (0),0.93
+860,Research & Development,Laboratory Technician,No,3377,Bertahan (0),15.84
+861,Research & Development,Laboratory Technician,Yes,5769,Berisiko Keluar (1),94.09
+862,Research & Development,Research Scientist,No,2439,Bertahan (0),41.01
+865,Sales,Sales Representative,Yes,2275,Bertahan (0),46.56
+866,Research & Development,Research Scientist,No,4968,Bertahan (0),33.01
+869,Sales,Manager,No,16291,Bertahan (0),1.65
+870,Human Resources,Human Resources,Yes,3195,Bertahan (0),10.34
+871,Research & Development,Research Scientist,No,3936,Berisiko Keluar (1),58.75
+873,Research & Development,Research Scientist,Yes,2307,Berisiko Keluar (1),88.25
+875,Research & Development,Research Scientist,No,2977,Bertahan (0),9.32
+882,Sales,Sales Executive,No,9610,Bertahan (0),43.58
+886,Research & Development,Manufacturing Director,No,9936,Bertahan (0),15.64
+889,Research & Development,Research Scientist,No,5098,Bertahan (0),13.85
+891,Research & Development,Research Scientist,No,2451,Bertahan (0),33.35
+894,Research & Development,Healthcare Representative,No,6842,Bertahan (0),1.64
+897,Research & Development,Laboratory Technician,No,3295,Berisiko Keluar (1),76.43
+898,Research & Development,Laboratory Technician,No,2062,Berisiko Keluar (1),51.93
+900,Human Resources,Human Resources,Yes,2335,Berisiko Keluar (1),83.5
+902,Research & Development,Manufacturing Director,Yes,4788,Berisiko Keluar (1),74.36
+903,Research & Development,Laboratory Technician,No,2305,Bertahan (0),23.75
+904,Research & Development,Manager,No,17426,Bertahan (0),0.13
+908,Sales,Sales Executive,Yes,5813,Berisiko Keluar (1),67.45
+910,Sales,Sales Executive,No,5677,Bertahan (0),7.59
+911,Sales,Sales Representative,No,2858,Berisiko Keluar (1),79.09
+913,Research & Development,Manufacturing Director,No,5131,Bertahan (0),2.75
+917,Research & Development,Laboratory Technician,Yes,5207,Berisiko Keluar (1),69.42
+920,Sales,Sales Executive,No,4898,Bertahan (0),40.69
+921,Research & Development,Research Scientist,No,2362,Berisiko Keluar (1),91.02
+923,Research & Development,Manager,No,19613,Bertahan (0),7.2
+925,Research & Development,Manufacturing Director,No,8578,Bertahan (0),1.22
+929,Research & Development,Research Scientist,Yes,3065,Bertahan (0),19.48
+930,Sales,Sales Representative,No,2679,Berisiko Keluar (1),94.25
+944,Sales,Sales Executive,No,4639,Bertahan (0),11.28
+946,Sales,Sales Executive,No,5476,Bertahan (0),34.19
+949,Research & Development,Laboratory Technician,Yes,3172,Berisiko Keluar (1),99.13
+950,Research & Development,Research Scientist,No,3143,Bertahan (0),12.68
+953,Sales,Sales Representative,No,2856,Bertahan (0),29.67
+954,Research & Development,Research Director,No,13206,Bertahan (0),1.38
+957,Sales,Sales Executive,Yes,4187,Berisiko Keluar (1),83.29
+958,Research & Development,Research Scientist,No,2862,Bertahan (0),35.6
+960,Sales,Sales Executive,No,4127,Bertahan (0),5.41
+966,Human Resources,Human Resources,No,2180,Berisiko Keluar (1),53.53
+967,Sales,Sales Executive,Yes,6834,Bertahan (0),45.44
+970,Research & Development,Research Scientist,No,4401,Bertahan (0),9.89
+974,Sales,Sales Representative,Yes,2644,Berisiko Keluar (1),61.38
+975,Research & Development,Laboratory Technician,No,6323,Berisiko Keluar (1),64.83
+978,Sales,Sales Executive,No,6799,Bertahan (0),3.52
+980,Human Resources,Human Resources,No,4071,Bertahan (0),17.11
+982,Sales,Sales Representative,No,2783,Berisiko Keluar (1),59.54
+984,Research & Development,Manager,No,19392,Bertahan (0),13.15
+986,Research & Development,Healthcare Representative,No,6667,Bertahan (0),2.14
+992,Sales,Sales Executive,Yes,5673,Berisiko Keluar (1),50.21
+994,Research & Development,Healthcare Representative,No,6384,Bertahan (0),27.09
+1000,Research & Development,Laboratory Technician,No,4066,Bertahan (0),16.7
+1001,Human Resources,Manager,Yes,19636,Bertahan (0),12.79
+1008,Sales,Sales Executive,No,6392,Bertahan (0),30.81
+1009,Sales,Sales Representative,No,2728,Berisiko Keluar (1),74.87
+1012,Human Resources,Human Resources,No,6077,Bertahan (0),38.33
+1016,Research & Development,Manufacturing Director,Yes,12965,Bertahan (0),7.6
+1023,Sales,Sales Executive,No,5487,Berisiko Keluar (1),57.78
+1024,Research & Development,Research Director,No,13348,Bertahan (0),7.45
+1025,Sales,Sales Executive,No,7140,Bertahan (0),24.8
+1026,Research & Development,Manager,No,16032,Bertahan (0),0.46
+1027,Research & Development,Research Director,No,19161,Bertahan (0),1.62
+1032,Research & Development,Research Scientist,No,2061,Bertahan (0),18.09
+1033,Human Resources,Human Resources,No,2145,Bertahan (0),39.6
+1034,Sales,Sales Executive,No,8628,Bertahan (0),8.18
+1042,Research & Development,Manager,No,16823,Bertahan (0),13.32
+1043,Research & Development,Research Scientist,No,2226,Berisiko Keluar (1),50.56
+1044,Research & Development,Healthcare Representative,No,9991,Bertahan (0),14.4
+1048,Research & Development,Healthcare Representative,No,8633,Bertahan (0),15.61
+1050,Sales,Sales Executive,Yes,5440,Berisiko Keluar (1),91.49
+1051,Sales,Sales Executive,No,5561,Bertahan (0),42.04
+1054,Research & Development,Laboratory Technician,Yes,5562,Berisiko Keluar (1),84.1
+1057,Research & Development,Healthcare Representative,No,5347,Bertahan (0),35.55
+1060,Sales,Sales Executive,No,9714,Bertahan (0),17.08
+1061,Research & Development,Research Scientist,Yes,2472,Berisiko Keluar (1),86.2
+1064,Sales,Sales Executive,No,4385,Berisiko Keluar (1),76.64
+1069,Research & Development,Healthcare Representative,Yes,4878,Berisiko Keluar (1),58.36
+1077,Human Resources,Human Resources,Yes,8837,Berisiko Keluar (1),79.32
+1080,Sales,Sales Executive,Yes,6134,Berisiko Keluar (1),60.86
+1081,Sales,Sales Executive,No,9888,Berisiko Keluar (1),60.62
+1084,Research & Development,Laboratory Technician,No,2766,Bertahan (0),15.17
+1089,Sales,Sales Representative,No,4502,Bertahan (0),37.2
+1093,Sales,Sales Executive,No,9250,Berisiko Keluar (1),65.18
+1097,Sales,Sales Representative,No,1091,Berisiko Keluar (1),92.33
+1100,Research & Development,Laboratory Technician,No,2406,Bertahan (0),35.94
+1103,Sales,Sales Executive,No,7991,Berisiko Keluar (1),66.89
+1104,Research & Development,Laboratory Technician,Yes,2398,Berisiko Keluar (1),77.77
+1105,Research & Development,Research Scientist,No,2132,Bertahan (0),5.77
+1109,Research & Development,Research Scientist,No,2144,Bertahan (0),21.16
+1119,Research & Development,Research Scientist,No,2044,Bertahan (0),1.79
+1122,Research & Development,Research Director,No,13464,Bertahan (0),8.92
+1129,Research & Development,Research Scientist,No,4087,Bertahan (0),30.1
+1133,Research & Development,Laboratory Technician,No,2705,Berisiko Keluar (1),50.83
+1134,Research & Development,Healthcare Representative,Yes,8321,Berisiko Keluar (1),58.95
+1139,Research & Development,Laboratory Technician,Yes,2166,Berisiko Keluar (1),95.16
+1147,Sales,Sales Executive,Yes,8103,Berisiko Keluar (1),51.68
+1150,Research & Development,Research Scientist,No,2897,Bertahan (0),16.25
+1152,Research & Development,Research Scientist,Yes,2432,Berisiko Keluar (1),92.85
+1161,Research & Development,Laboratory Technician,No,2450,Berisiko Keluar (1),69.63
+1163,Research & Development,Manager,No,11244,Bertahan (0),5.31
+1165,Sales,Sales Executive,Yes,5204,Bertahan (0),8.07
+1167,Sales,Sales Executive,Yes,7847,Bertahan (0),15.24
+1169,Research & Development,Research Scientist,No,2718,Bertahan (0),15.65
+1173,Sales,Sales Executive,Yes,5617,Berisiko Keluar (1),83.66
+1188,Research & Development,Research Director,No,11031,Bertahan (0),0.85
+1190,Research & Development,Laboratory Technician,No,4197,Bertahan (0),32.07
+1202,Sales,Sales Executive,No,6728,Bertahan (0),8.31
+1214,Research & Development,Laboratory Technician,Yes,1129,Bertahan (0),44.25
+1215,Research & Development,Research Scientist,Yes,2439,Berisiko Keluar (1),93.84
+1219,Research & Development,Research Scientist,No,6854,Bertahan (0),6.61
+1225,Research & Development,Manager,No,19431,Bertahan (0),3.16
+1226,Sales,Sales Executive,No,4105,Bertahan (0),8.88
+1229,Research & Development,Laboratory Technician,Yes,2379,Berisiko Keluar (1),71.42
+1230,Research & Development,Research Director,No,19038,Bertahan (0),2.86
+1237,Sales,Manager,No,19586,Bertahan (0),22.96
+1246,Research & Development,Manufacturing Director,No,5762,Bertahan (0),0.24
+1247,Sales,Sales Representative,No,2760,Berisiko Keluar (1),94.34
+1248,Research & Development,Research Scientist,No,2109,Bertahan (0),34.73
+1250,Research & Development,Research Scientist,Yes,2437,Berisiko Keluar (1),96.65
+1252,Research & Development,Healthcare Representative,Yes,6294,Bertahan (0),42.6
+1254,Human Resources,Human Resources,No,2592,Bertahan (0),0.9
+1256,Research & Development,Manufacturing Director,Yes,4663,Berisiko Keluar (1),69.44
+1267,Research & Development,Manager,No,13116,Bertahan (0),10.85
+1268,Research & Development,Healthcare Representative,No,5063,Berisiko Keluar (1),70.09
+1270,Sales,Sales Executive,No,5390,Bertahan (0),6.29
+1274,Research & Development,Research Director,Yes,14411,Berisiko Keluar (1),97.45
+1276,Research & Development,Laboratory Technician,No,2837,Berisiko Keluar (1),87.59
+1283,Research & Development,Manager,No,15202,Bertahan (0),1.48
+1284,Research & Development,Healthcare Representative,Yes,4069,Bertahan (0),5.34
+1290,Research & Development,Research Scientist,No,4332,Bertahan (0),18.52
+1293,Research & Development,Research Scientist,No,3433,Berisiko Keluar (1),80.53
+1294,Sales,Sales Executive,No,5675,Bertahan (0),6.84
+1295,Research & Development,Research Scientist,Yes,2933,Berisiko Keluar (1),83.69
+1296,Research & Development,Manufacturing Director,No,4855,Bertahan (0),19.91
+1298,Research & Development,Manufacturing Director,Yes,6142,Berisiko Keluar (1),50.84
+1306,Sales,Sales Representative,No,2269,Berisiko Keluar (1),69.23
+1312,Sales,Sales Representative,No,1081,Berisiko Keluar (1),74.21
+1316,Sales,Sales Executive,No,5468,Berisiko Keluar (1),54.82
+1318,Research & Development,Research Scientist,Yes,2342,Berisiko Keluar (1),50.54
+1338,Research & Development,Manufacturing Director,No,5321,Berisiko Keluar (1),67.77
+1340,Research & Development,Research Director,No,16328,Bertahan (0),18.42
+1341,Research & Development,Research Director,No,17603,Bertahan (0),1.4
+1343,Sales,Sales Executive,Yes,8564,Berisiko Keluar (1),89.74
+1346,Research & Development,Laboratory Technician,No,4841,Berisiko Keluar (1),55.01
+1349,Research & Development,Research Scientist,Yes,6962,Bertahan (0),24.62
+1352,Research & Development,Research Scientist,No,3117,Bertahan (0),38.78
+1358,Research & Development,Healthcare Representative,Yes,5811,Berisiko Keluar (1),77.16
+1360,Research & Development,Laboratory Technician,No,2440,Berisiko Keluar (1),65.02
+1364,Sales,Sales Executive,Yes,9907,Berisiko Keluar (1),97.48
+1365,Research & Development,Laboratory Technician,No,5346,Bertahan (0),43.53
+1366,Research & Development,Research Scientist,Yes,2133,Bertahan (0),26.83
+1367,Research & Development,Research Scientist,No,5484,Bertahan (0),42.47
+1381,Research & Development,Manufacturing Director,No,6883,Bertahan (0),1.1
+1383,Sales,Sales Executive,No,6500,Bertahan (0),11.61
+1386,Research & Development,Research Scientist,No,3517,Berisiko Keluar (1),56.44
+1388,Sales,Sales Executive,No,5147,Bertahan (0),16.08
+1390,Research & Development,Manufacturing Director,No,6549,Bertahan (0),33.83
+1392,Sales,Sales Representative,No,2430,Bertahan (0),35.13
+1393,Sales,Manager,No,15972,Bertahan (0),0.58
+1397,Research & Development,Laboratory Technician,No,2810,Bertahan (0),8.19
+1399,Research & Development,Laboratory Technician,No,2028,Bertahan (0),1.45
+1407,Sales,Sales Executive,Yes,5368,Bertahan (0),6.0
+1408,Sales,Sales Executive,No,8237,Bertahan (0),6.76
+1409,Sales,Sales Executive,No,4507,Bertahan (0),11.37
+1412,Sales,Sales Representative,Yes,2308,Bertahan (0),48.26
+1413,Research & Development,Manufacturing Director,No,5295,Bertahan (0),11.93
+1415,Research & Development,Research Director,No,19665,Bertahan (0),7.35
+1417,Sales,Sales Executive,No,9241,Bertahan (0),39.27
+1425,Human Resources,Manager,Yes,16437,Berisiko Keluar (1),55.26
+1428,Research & Development,Healthcare Representative,No,4148,Bertahan (0),0.29
+1430,Research & Development,Research Scientist,No,4771,Bertahan (0),2.51
+1437,Research & Development,Laboratory Technician,No,3748,Bertahan (0),5.47
+1444,Research & Development,Research Scientist,Yes,3760,Berisiko Keluar (1),97.08
+1448,Research & Development,Healthcare Representative,Yes,10124,Berisiko Keluar (1),76.25
+1449,Sales,Sales Executive,No,4198,Bertahan (0),23.2
+1463,Sales,Sales Executive,Yes,7082,Bertahan (0),32.54
+1467,Research & Development,Research Director,No,13269,Bertahan (0),0.21
